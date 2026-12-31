@@ -1,0 +1,12 @@
+[{"id":"a1","plan":"drake","els":["br"],"h":"courbe","c":"flamme","w":"cuir","t":"fleche","p":"fissures"},
+{"id":"a2","plan":"wyverne","els":["gi","nu"],"h":"lames","c":"pics","w":"cuir","t":"dard","p":"rayures"},
+{"id":"a3","plan":"serpent","els":["ma","au"],"h":"bois","c":"voile","t":"nageoire","x":"moustaches+barbe","p":"ecume","gl":1},
+{"id":"a4","plan":"bete","els":["or","nu"],"hd":"felin","o":"pointe","c":"criniere","t":"plumes","p":"rayures"},
+{"id":"a5","plan":"brute","els":["ro","se"],"h":"fourche","c":"plaques","p":"plaques","def":1,"x":"armure"},
+{"id":"a6","plan":"oiseau","els":["br","au"],"o":"plume","w":"plumes","t":"plumes","c":"plumes"},
+{"id":"a7","plan":"carapace","els":["se","ro"],"x":"arbre","p":"taches"},
+{"id":"a8","plan":"esprit","els":["ar"],"p":"etoiles","x":"halo+orbes"},
+{"id":"a9","plan":"divin","els":["au","ve"],"h":"couronne","w":"plumes","x":"halo","p":"spirales"},
+{"id":"b1","plan":"insecte","els":["ve","ar"],"w":"fee","p":"taches"},
+{"id":"b2","plan":"drake","els":["se"],"h":"bois","c":"feuilles","w":"feuille","t":"feuille","p":"taches","stage":1},
+{"id":"b3","plan":"drake","els":["ar","gi"],"h":"cristal","c":"cristaux","w":"cristal","t":"cristal","p":"etoiles","stage":4}]

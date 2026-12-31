@@ -1,0 +1,23 @@
+{
+  "name": "drakeole",
+  "version": "1.1.0",
+  "description": "Drakéole, l'archipel suspendu",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "apk": "node tools/build.mjs && bash tools/apk.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@fontsource/alegreya-sans": "^6.0.1",
+    "@fontsource/grenze-gotisch": "^6.0.1",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "three": "^0.170.0"
+  },
+  "private": true
+}

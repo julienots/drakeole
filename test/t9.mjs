@@ -1,0 +1,6 @@
+import * as G from '../src/state.js';import {stageInfo,SP} from '../src/data.js';import {Battle} from '../src/battle-core.js';import {rng} from '../src/util.js';
+const m={};globalThis.localStorage={getItem:k=>m[k]??null,setItem:(k,v)=>m[k]=v,removeItem:k=>delete m[k]};
+for(const[n,v]of[['cassée','{"v":1,cassé'],['vide',''],['mauvais type','{"v":1,"cr":4}'],['espèce inconnue',null]]){let d=v;if(v===null){const s=G.fresh();s.cr=[{id:9,s:'inexistant',l:1,r:0,ru:[]}];d=JSON.stringify(s)}m['drakeole.s1']=d;let r;try{r=G.load();console.log('sauvegarde',n,'→',r?'relue, créatures '+r.cr.length:'nouvelle partie')}catch(e){console.log('PLANTE',n,e.message)}}
+// repli Android : fichier principal cassé, copie saine
+globalThis.Android={load:()=>'{cassé',backup:()=>JSON.stringify({...G.fresh(),nv:12}),save(){}};console.log('repli Android → niveau',G.load()?.nv);
+const R=rng('fin');for(const i of[79,89]){const I=stageInfo(i);for(const[rar,l,rk]of[[2,60,5],[3,55,4],[3,60,5]]){const p=SP.filter(s=>s.rar===rar&&s.kind!=='G');let w=0;for(let k=0;k<60;k++)w+=new Battle([0,1,2].map(()=>({s:R.pick(p).id,l,rk})),I.waves,k+1).auto().win;console.log('boss',i+1,'niv',I.lv,'| rareté',rar,'niv',l,'→',Math.round(w/60*100)+'%')}}

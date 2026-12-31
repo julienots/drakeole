@@ -1,0 +1,9 @@
+node_modules/
+build/
+vendor/
+test/out/
+dist/*
+!dist/Drakeole.apk
+*.jks
+*.pass
+*.keystore

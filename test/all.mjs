@@ -1,0 +1,5 @@
+import {SP} from '../src/species.js';import fs from 'fs';
+const V={h:'courbe belier bois licorne couronne fourche lames cristal eclair spirale ramure croissant antennes regne',o:'pointe nageoire plume chauve longue',c:'pics plaques voile flamme feuilles cristaux criniere plumes bolets eventail epines',w:'cuir plumes fee feuille cristal papillon lumiere',t:'non fleche masse nageoire feuille flamme cristal plumes dard crin paon lame',p:'uni rayures taches fissures etoiles spirales plaques ecume degrade ocelles nebuleuse marbre'};const XV='moustaches barbe halo orbes armure collier volcan arbre fleurs ailettes epee lance hache soleil anneaux cape'.split(' ');for(const s of SP)for(const x of(s.x||'').split('+'))if(x&&!XV.includes(x))console.log('parure inconnue',s.id,x);
+for(const s of SP)for(const k in V)if(s[k]&&!V[k].split(' ').includes(s[k]))console.log('trait inconnu',s.id,k,s[k]);
+const n={};for(const s of SP){n[s.kind+s.rar]=(n[s.kind+s.rar]||0)+1}console.log(SP.length,new Set(SP.map(s=>s.id)).size,new Set(SP.map(s=>s.name)).size,n);
+const [a,b,f]=process.argv.slice(2);fs.writeFileSync(f,JSON.stringify(SP.slice(+a,+b)));
